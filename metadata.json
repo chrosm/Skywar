@@ -1,0 +1,8 @@
+{
+  "name": "Sky Vanguard: Ved's Mission",
+  "description": "An 8-bit retro vertical fighter plane arcade game featuring pilot Ved, wingman Captain Dhairya, antagonist Commander Ishaan, multi-phase boss battles, laser & shield power-ups, and a live chiptune soundtrack.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
